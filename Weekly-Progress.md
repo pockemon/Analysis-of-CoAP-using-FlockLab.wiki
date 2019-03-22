@@ -2,3 +2,9 @@
 ### Week 0 (March 15-21, 2019):
 - [x] Create Repository for this project
 - [x] Go through all the references mentioned in project repo
+
+### Week 1 (March 22-28, 2019):
+- [x] Go through the basics of Flocklab
+- [ ] To run the CoAP in contiki os and to generate binary file
+- [ ] To upload the generated binary file in flocklab and to test it's results
+
