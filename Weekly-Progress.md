@@ -2,6 +2,7 @@
 ### Week 0 (March 15-21, 2019):
 - [x] Create Repository for this project
 - [x] Go through all the references mentioned in project repo
+- [x] To meet the mentor and discuss about the project [What exactly needs to be done]
 
 ### Week 1 (March 22-28, 2019):
 - [x] Go through the basics of Flocklab
