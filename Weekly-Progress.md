@@ -5,7 +5,7 @@
 - [x] To meet the mentor and discuss about the project [What exactly needs to be done]
 
 ### Week 1 (March 22-28, 2019):
-- [x] Go through the basics of Flocklab
+- [x] Go through the basics of Flocklab and contiki
 - [ ] To run the CoAP in contiki os and to generate binary file
 - [ ] To upload the generated binary file in flocklab and to test it's results
 
