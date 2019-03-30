@@ -10,6 +10,8 @@
 - [x] To Go through the other papers which sir told us,to find out the configuration they have used in flocklab
 
 ### Week 2(March 29-April 4,2019):
+- [ ] Removed most of the resources except for hello resource and compiled the server code. It got compiled 
+      successfully and we simulated it on Cooja as well.
 - [ ] To run the CoAP in contiki os and to generate binary file
 - [ ] To reduce the resources in server file so that it can run on sky mote in cooja
 
