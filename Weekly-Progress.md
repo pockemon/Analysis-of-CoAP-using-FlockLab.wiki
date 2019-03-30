@@ -7,7 +7,7 @@
 ### Week 1 (March 22-28, 2019):
 - [x] Go through the basics of Flocklab and contiki
 - [x] To Go through the tutorial section of flocklab and to try out the examples
-- [x] To Go through the other papers which sir told us,to find out the configuration they have used in flocklab
+- [x] To Go through the other papers which sir told us,to find out the configuration(topology) they have used in flocklab
 
 ### Week 2(March 29-April 4,2019):
 - [x] Removed most of the resources except for hello resource and compiled the server code. It got compiled 
