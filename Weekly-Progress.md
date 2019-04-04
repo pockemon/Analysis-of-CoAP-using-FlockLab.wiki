@@ -17,6 +17,6 @@
       cooja [for checking whether we are getting appropriate ``CON`` and ```ACK``` messages or not]
 
 ### Week 3(April 4-April 10,2019):
-- [ ] To make an xml file (for topology and configuration),which will be uploaded in Flocklab to get the results
+- [x] To make an xml file (for topology and configuration),which will be uploaded in Flocklab to get the results
 - [ ] To analyze the results we'll get through flocklab
 
