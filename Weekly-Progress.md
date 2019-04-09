@@ -24,5 +24,7 @@
       messages in the results of test,so that we can calculate RTT based on timestamps of those messages. <br>
       https://groups.google.com/forum/#!topic/flocklab-users/K_lAxsLsPqk <br>
       https://groups.google.com/forum/#!topic/flocklab-users/GU4gxaHvOro 
+- [x] Created another xml with all configurations[gpioconf,gpioactuation,powerprofiling,serialconf] and tried to generate 
+       results for it.
 - [ ] To analyze the results we'll get through flocklab
 
