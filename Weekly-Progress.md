@@ -18,5 +18,7 @@
 
 ### Week 3(April 4-April 10,2019):
 - [x] To make an xml file (for topology and configuration),which will be uploaded in Flocklab to get the results
+- [x] Posted a mail in flocklab-user-maling list: <br>How do we know when we are getting CON and when we are getting ACN 
+      messages in the results of test,so that we can calculate RTT based on timestamps of those messages.
 - [ ] To analyze the results we'll get through flocklab
 
