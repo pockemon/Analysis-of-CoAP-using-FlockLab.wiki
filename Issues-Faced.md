@@ -10,6 +10,8 @@
 * When we ran xml file flocklab, after seeing the output we analyzed that server is not getting activated[not connected] and we are also not able to do the tuneslipping in that.
 * So we tried to find out how to add a bridge connection between server and client and how to do the tune slipping.
 * After that we changed the test configuration as per following: <br>
-    Client code- to run it on our own system <br>
-    Server code and router code- to run those in the flocklab server <br>
-    Output: Empty data <br>
+    ``` Client code- to run it on our own system ``` <br>
+    ``` Server code and router code- to run those in the flocklab server ``` <br>
+    ``` Output: Empty data <br> ```
+* In the above we think that client should be able to ping,but we that we need ip address of server mote which we don't have[we only have port no of it]
+* So we are still figuring out how to find the ip address of server mote which is there in flocklab.
