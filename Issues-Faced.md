@@ -1,6 +1,7 @@
 * Initially we read the research papers related to coap. The link to these is available in the resources 
   section.
 * Next we had to install contiki. If you have ubuntu then there is no need to install a virtual machine. 
+
 * How to compile and run, client and server programs in cooja.
   Cooja is a simulator where we can demonstrate routing and interaction between motes in a network.
   It is already present in Contiki, in the contiki/tools/cooja directory.
@@ -15,23 +16,34 @@
   which case the code needs to be optimised and all the unnecessary part of the code has to be removed.
 
 * Finding details about how to perform tuneslipping in cooja.
-  Creating a bridge between the client and the server through a border-router is known as tunsliping. 
-  /5. To make the connection, right click on the border-router->select mote tools->Serial socket(SERVER) 
-  \6. In the window which opens click on start.
-  7. Then in the terminal type: make connect-router-cooja. This will perform the tunsliping.
-  8. Now you can start running the simulation.
-  9. To collect pcap data click on Tools->radio messages. 
+  Creating a bridge between the client and the server through a border-router is known as tunsliping.<br>
+  5. To make the connection, right click on the border-router->select mote tools->Serial socket(SERVER)<br> 
+  6. In the window which opens click on start.<br>
+  7. Then in the terminal type: make connect-router-cooja. This will perform the tunsliping.<br>
+  8. Now you can start running the simulation.<br>
+  9. To collect pcap data click on Tools->radio messages.<br> 
      Then in the window which opens click on Analyser->6Lowpan analyser with pcap.
      The generated pcap can be seen in contiki->tools->cooja->build
 
 * Initially when we ran the server program in cooja, it gave us memory problems[server program is taking more memory because of the resources described in that program]. This happens because the memory available on IoT devices is very constrained.
-* To deal with this issue we had to remove many resources, which we were not using in our simulation, from the 
-  server code. So we removed most of the resources except hello-world and toggle as we needed these for testing purposes.
-* Then we added the ip-address of server in client code so that client can communicate with server.
-* Then we uploaded the images[.sky files of server, client and router code] in flocklab and also created the xml file for test configuration in flocklab.
-* First when we ran the test configuration we ran it without serial conf. so because of that we are not getting output like ``` requesting hello/world ``` and other messages, we are only getting toggle at that time.
-* After that we have added the serial conf. , so we are getting those messages also.[ascii mote in the serial conf in xml file is responsible for that messages]
-* When we ran the xml file in flocklab, after seeing the output we analyzed that server is not getting activated[not connected] and we are also not able to do the tuneslipping in that.
+To deal with this issue we had to remove many resources, which we were not using in our simulation, from the server code. So we removed most of the resources except hello-world and toggle as we needed these for testing purposes.
+* In the cooja simulation by clicking on View->Address, we displayed the address. Then we added this IP-address of the server in the client code so that the client could communicate with the server.
+On running the cooja simulation we were able to observe the CON and ACK messages being sent in the pcap, also we could see the Hello World resource being accessed.
+
+*Running a simulation in flock lab:
+* 1. Compile the server, client and border-router codes. Upload the images[.sky files of server, client and router code] in flock lab. Create a xml file for test configuration in flock lab. The instruction to do this are available on the flocklab website in the tutorials section.
+To compile a code for sky mote: make <program_name> TARGET=sky
+
+* Initially we were not getting any output like `requesting hello/world', etc and other messages.
+* To deal with this we added the <serial conf> tag in the xml file.
+         <serialConf>
+		<obsIds>004</obsIds> 		
+		<baudrate>115200</baudrate> 
+		<mode>ascii</mode>
+	</serialConf>	
+The ascii mode is responsible for generating the output file.
+
+* After running the simulation in flocklab, we analysed the output and observed that server is not getting activated[not connected] and we are also not able to do the tunslipping to create the bridge between the client, server and border-router.
 * So we tried to find out how to add a bridge connection between server and client and how to do the tune slipping.
 * After that we changed the test configuration as per following: <br>
     ``` Client code- to run it on our own system ``` <br>
