@@ -6,8 +6,8 @@
 * How to compile and run, client and server programs in cooja. <br>
   Cooja is a simulator where we can demonstrate routing and interaction between motes in a network.
   It is already present in Contiki, in the contiki/tools/cooja directory.
-  To run Cooja, in the terminal type: sudo ant jar
-  Then type: sudo ant run
+  To run Cooja, in the terminal type: ``` sudo ant jar ``` <br>
+  Then type: ``` sudo ant run ```
 
 * To run a simulation in Cooja:
   1. Click on File->Simulation->New simulation->Create
