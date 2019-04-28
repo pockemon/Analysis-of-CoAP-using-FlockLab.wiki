@@ -19,6 +19,8 @@
 * Initially when we ran the server program in cooja, it gave us memory problems[server program is taking more memory because of the resources described in that program]. This happens because the memory available on IoT devices is very constrained.
 To deal with this issue we had to remove many resources, which we were not using in our simulation, from the server code. So we removed most of the resources except hello-world and toggle as we needed these for testing purposes.
 
+* The er-example-client code does not access the 'hello' resource and so we need to add the service url 'test/hello' into the client code.
+
 * Finding details about how to perform tuneslipping in cooja.
   Creating a bridge between the client and the server through a border-router is known as tunsliping.<br>
   1. To make the connection, right click on the border-router->select mote tools->Serial socket(SERVER)<br> 
@@ -117,3 +119,4 @@ The ascii mode is responsible for generating the output file.
 * If we are able to ping the server from the client running on our system then we think even the coap code will 
   also run perfectly and the hello resource will also get accessed by the server and we will get the desired 
   output. 
+
