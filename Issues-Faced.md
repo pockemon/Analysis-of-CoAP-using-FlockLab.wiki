@@ -15,7 +15,7 @@
   which case the code needs to be optimised and all the unnecessary part of the code has to be removed.
 
 * Finding details about how to perform tuneslipping in cooja.
-  Creating a bridge between the client and the server through a border-router is known as tunsliping.
+  Creating a bridge between the client and the server through a border-router is known as tunsliping. 
   5. To make the connection, right click on the border-router->select mote tools->Serial socket(SERVER) 
   6. In the window which opens click on start.
   7. Then in the terminal type: make connect-router-cooja. This will perform the tunsliping.
