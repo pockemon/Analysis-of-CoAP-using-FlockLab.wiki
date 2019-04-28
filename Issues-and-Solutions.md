@@ -71,7 +71,7 @@ The ascii mode is responsible for generating the output file.
 2. Once the test has started in flocklab, you need to create a tunnel between the Border Router and your 
    desktop. For that you should have the correct Serial Configuration, otherwise, you won't have the permission 
    for connecting to the flocklab node
-
+```
    <serialConf>
       <obsIds>004</obsIds> 
       <port>serial</port> 
@@ -79,7 +79,7 @@ The ascii mode is responsible for generating the output file.
       <mode>ascii</mode> 
       <remoteIp>YOUR_IP</remoteIp> 
    </serialConf>
-
+```
 3. Contiki provides the contiki/tools/tunslip6 tool that we call to connect to the Border Router. This tool 
    converts IP packets to SLIP and vice versa:
    
