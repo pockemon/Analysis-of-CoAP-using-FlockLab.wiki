@@ -83,7 +83,7 @@ The ascii mode is responsible for generating the output file.
 3. Contiki provides the contiki/tools/tunslip6 tool that we call to connect to the Border Router. This tool 
    converts IP packets to SLIP and vice versa:
    
-   sudo contiki/tools/tunslip6 -a whymper.ee.ethz.ch -p PORT aaaa::1/64
+   ```sudo contiki/tools/tunslip6 -a whymper.ee.ethz.ch -p PORT aaaa::1/64```
 
    PORT can be calculated based on the id of flocklab observer node: 50100 + NodeID
    aaaa::1/64 defines the prefix that the RPL Border Router uses for distributing global IPv6 addresses among 
@@ -94,21 +94,21 @@ The ascii mode is responsible for generating the output file.
 4. In order to be able to communicate with the Border Router and the nodes behind it, we need to fix the routing 
    on our machine. For example, on MAC OS we create the routing for the subnet aaaa:1 to go through tun0:
 
-   sudo route add -inet6 -net aaaa::1 -prefixlen 64 -interface tun0
+   ```sudo route add -inet6 -net aaaa::1 -prefixlen 64 -interface tun0```
 
 5. Now we should be able to ping all the nodes behind the Border Router:
    
-   ping6 aaaa::200:0:0:3
+   ```ping6 aaaa::200:0:0:3```
 
 
 6. dtls-server: The minimal-net creates a tap device, which should get a subnet assigned, for instance 
    fdfd::1/64
 
-   sudo ifconfig tap0 inet6 fdfd::1/64 up
+   ```sudo ifconfig tap0 inet6 fdfd::1/64 up```
   
    Make sure you can ping the dtls-server. On some machines, you have to add the routing for tap device:
    
-   sudo route add -inet6 -net fdfd::1 -prefixlen 64 -interface tap0
+   ```sudo route add -inet6 -net fdfd::1 -prefixlen 64 -interface tap0```
 
    Now if the local routing is correct, dtls-client from Flocklab can talk to dtls-server on our machine.
  
