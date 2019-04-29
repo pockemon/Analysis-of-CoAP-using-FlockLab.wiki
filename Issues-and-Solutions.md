@@ -62,9 +62,9 @@ The ascii mode is responsible for generating the output file.
 
 * After that we changed the test configuration as per following: <br>
 ```
-     Run the client code on our systems<br>
-     Run the server code and router code in the flocklab server<br>
-     But even by this, we obtained blank output files.<br> 
+     Run the client code on our systems
+     Run the server code and router code in the flocklab server
+     But even by this, we obtained blank output files
 ```
 
 * How to run the client code on your own system and then perform tunslipping:
