@@ -69,8 +69,8 @@ The ascii mode is responsible for generating the output file.
 
 * How to run the client code on your own system and then perform tunslipping:
 1. On the desktop machine type: <br>
-  ```  make er-example-client TARGET=minimal-net or make er-example-client TARGET=sky ``` <br>
-   ``` sudo ./er-example-client.minimal-net  or sudo ./er-example-client.sky ```  <br>
+  ```  make er-example-client TARGET=sky ``` <br>
+   ``` sudo ./er-example-client.sky ```  <br>
 
 2. Once the test has started in flocklab, you need to create a tunnel between the Border Router and your 
    desktop. For that you should have the correct Serial Configuration, otherwise, you won't have the permission 
