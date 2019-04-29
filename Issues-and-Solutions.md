@@ -10,8 +10,8 @@
   Then type: ``` sudo ant run ```
 
 * To run a simulation in Cooja:
-  1. Click on File->Simulation->New simulation->Create
-  2. To add motes, click on Motes->Create new mote type->Then choose the mote as per requirement
+  1. Click on ``` File->Simulation->New simulation->Create ```
+  2. To add motes, click on ``` Motes->Create new mote type->Then choose the mote as per requirement ```
   3. Browse and select the code which needs to be run on the mote. Compile and create the mote.
   In case there is not enough memory available on the mote to run the code then your code will not compile. In 
   which case the code needs to be optimised and all the unnecessary part of the code has to be removed.
@@ -23,15 +23,15 @@ To deal with this issue we had to remove many resources, which we were not using
 
 * Finding details about how to perform tuneslipping in cooja.
   Creating a bridge between the client and the server through a border-router is known as tunsliping.<br>
-  1. To make the connection, right click on the border-router->select mote tools->Serial socket(SERVER)<br> 
+  1. To make the connection, right click on the ``` border-router->select mote tools->Serial socket(SERVER) ``` <br> 
   2. In the window which opens click on start.<br>
   3. Then in the terminal type: make connect-router-cooja. This will perform the tunsliping.<br>
   4. Now you can start running the simulation.<br>
   5. To collect pcap data click on Tools->radio messages.<br> 
-     Then in the window which opens click on Analyser->6Lowpan analyser with pcap.
-     The generated pcap can be seen in contiki->tools->cooja->build
+     Then in the window which opens click on ``` Analyser->6Lowpan analyser with pcap ``` .
+     The generated pcap can be seen in ``` contiki->tools->cooja->build ```
 
-* In the cooja simulation by clicking on View->Address, we displayed the address. Then we added this IP-address of the server in the client code so that the client could communicate with the server.
+* In the cooja simulation by clicking on ``` View->Address ``` , we displayed the address. Then we added this IP-address of the server in the client code so that the client could communicate with the server.
 On running the cooja simulation we were able to observe the CON and ACK messages being sent in the pcap, also we could see the Hello World resource being accessed in the mote output.
 
 * Running a simulation in flock lab:
@@ -61,14 +61,16 @@ The ascii mode is responsible for generating the output file.
 * So we tried to find out how to add a bridge connection between server and client and how to do the tune slipping. <br>
 
 * After that we changed the test configuration as per following: <br>
+```
      Run the client code on our systems<br>
      Run the server code and router code in the flocklab server<br>
      But even by this, we obtained blank output files.<br> 
+```
 
 * How to run the client code on your own system and then perform tunslipping:
 1. On the desktop machine type:
-   make er-example-client TARGET=minimal-net
-   sudo ./er-example-client.minimal-net
+  ```  make er-example-client TARGET=minimal-net or make er-example-client TARGET=sky```
+   ``` sudo ./er-example-client.minimal-net  or sudo ./er-example-client.sky ``` 
 
 2. Once the test has started in flocklab, you need to create a tunnel between the Border Router and your 
    desktop. For that you should have the correct Serial Configuration, otherwise, you won't have the permission 
